@@ -8,8 +8,6 @@ name: Generate Quran Trivia Questions
 # rate-limiting GitHub runners. Falls back to opencode.ai oc/hy3-free if NVIDIA fails.
 
 on:
-  schedule:
-    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
